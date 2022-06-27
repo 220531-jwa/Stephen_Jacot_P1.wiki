@@ -11,3 +11,9 @@ What I will do today : Researching how to make my tables in 3NF and working more
 What I have done : Database 3NF setup, Set up some front end design for the employee form
 What failures I have encountered : Not being able to set up the login screen
 What I will do today : Setting up the login screen.
+
+6/27/2022
+
+What I have done : Trying to get Login page to work
+What failures I have encountered : Encountered a not found error
+What I will do today : Need to figure out how to fix the not found error.
