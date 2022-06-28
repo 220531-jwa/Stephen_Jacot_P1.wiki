@@ -17,3 +17,9 @@ What I will do today : Setting up the login screen.
 What I have done : Trying to get Login page to work
 What failures I have encountered : Encountered a not found error
 What I will do today : Need to figure out how to fix the not found error.
+
+6/28/2022
+
+What I have done : Made sure the employee login is working. Worked on the manager login
+What failures I have encountered : Roadblocks is the manager login
+What I will do today : Troubleshooting the manager login
