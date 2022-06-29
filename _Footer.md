@@ -23,3 +23,9 @@ What I will do today : Need to figure out how to fix the not found error.
 What I have done : Made sure the employee login is working. Worked on the manager login
 What failures I have encountered : Roadblocks is the manager login
 What I will do today : Troubleshooting the manager login
+
+6/29/2022
+
+What I have done : Fixed manager login. Started on submission for creating a form
+What failures I have encountered : bugs concerning inputting employee information
+What I will do today : work on those bugs concerning inputting employee information and get started on viewing all of the forms on the manager side
