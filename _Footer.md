@@ -29,3 +29,7 @@ What I will do today : Troubleshooting the manager login
 What I have done : Fixed manager login. Started on submission for creating a form
 What failures I have encountered : bugs concerning inputting employee information
 What I will do today : work on those bugs concerning inputting employee information and get started on viewing all of the forms on the manager side
+
+What I have done : Worked on Grade Submission
+What failures I have encountered : Errors regarding grade submission where the type of input in html doesn't match the boolean in java.
+What I will do today : figure out how to deal with grade submission
