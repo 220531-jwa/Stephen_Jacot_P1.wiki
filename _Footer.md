@@ -33,3 +33,7 @@ What I will do today : work on those bugs concerning inputting employee informat
 What I have done : Worked on Grade Submission
 What failures I have encountered : Errors regarding grade submission where the type of input in html doesn't match the boolean in java.
 What I will do today : figure out how to deal with grade submission
+
+What I have done : Made methods to get form by user ID started working on the business logic for my application
+What failures I have encountered : Figuring out how do get the total
+What I will do today : try to get the get all forms function working.
